@@ -1,0 +1,1 @@
+﻿<push><value=PlayerName><pop> A kapcsolat megszakadt az H5 Lobby-val. Ha a Rating Channel-en játszottál, a játék eredménystatisztikái nem kerülnek elküldésre a szerverre.

@@ -1,9 +1,9 @@
-﻿Lehetővé teszi annak beállítását, hogy a semleges hősök milyen gyakran támogassák a semleges lénycsoportokat. A semleges hősök ugyanolyan szintűek lesznek, mint a hős. Nem ajánlott MMH5.5 térképekhez, mivel a semleges ellenállás már fel van méretezve.
-
-Normál: Kikapcsolva
-
-Nehéz: ~25% a lénycsoportokból
-
-Hősies: ~50% a lénycsoportokból
-
-Lehetetlen: ~90% a lénycsoportokból
+﻿A Semleges Hősök különféle erősítő és gyengítő varázslatokkal támogatják a semleges lénycsoportokat a harc során.
+<br><left>
+<color=white>Normal<color_default>: Letiltva
+<color=white>Hard<color_default>: 33% csatánkénti esély
+<color=white>Heroic<color_default>: 50% csatánkénti esély
+<color=white>Impossible<color_default>: Minden csatánként
+<br><center>
+A hős a támadó hős szintjéhez igazodik, és 5 véletlenszerű varázslatot sajátít el.
+A barbárok ehelyett a „Harci kiáltás”, a „Vérhívás” és a „Roham” harci kiáltásokat sajátítják el.

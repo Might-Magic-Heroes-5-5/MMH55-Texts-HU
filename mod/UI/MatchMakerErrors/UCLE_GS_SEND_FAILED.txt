@@ -1,0 +1,1 @@
+﻿A művelet sikertelen volt. H5 Lobby szolgáltatás <value=ServiceName> nem sikerült kapcsolatba lépni vele. Ellenőrizze az internetkapcsolatát. Hibakód: <value=ErrorCode>

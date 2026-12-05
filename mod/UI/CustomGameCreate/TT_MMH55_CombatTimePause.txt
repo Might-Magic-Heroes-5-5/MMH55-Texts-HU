@@ -1,0 +1,1 @@
+﻿<body>A játékos körének időzítőjét állítsd le, amíg harcban van.

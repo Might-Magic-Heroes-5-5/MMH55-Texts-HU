@@ -1,0 +1,14 @@
+﻿Szia!
+
+Úgy tűnik, hogy a játékot nem a megfelelő exe-fájllal indítottad el.
+Ez problémákat okozhat a játék során, ezért a program most leáll.
+Kérlek, használd a mod által biztosított exe-fájlokat:
+- MMH55_64.exe – egyjátékos és többjátékos módhoz
+- MMH55_Utility_64.exe – AI-játékosokkal zajló többjátékos LAN-meccsekhez
+
+Ha szeretnéd rögzíteni a Gog/Steam óráidat, nézd meg a telepítési útmutatót:
+www.moddb.com/mods/might-magic-heroes-55/
+tutorials/mmh55-installation-upgrade
+
+Üdvözlettel,
+az MMH55 csapata
