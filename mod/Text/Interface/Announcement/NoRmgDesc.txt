@@ -1,0 +1,2 @@
+﻿Az MMH55_64.exe nem alkalmas térképkészítésre.
+Térkép készítéséhez használja az MMH55_Utility_64.exe vagy az MMH55_Editor_64.exe fájlt.

@@ -1,0 +1,2 @@
+﻿A művelet sikertelen volt
+H5 Lobby szervíz <value=ServiceName> hibát dobott vissza: <value=ErrorCode>

@@ -1,0 +1,1 @@
+﻿Megszakadt a kapcsolatod az H5 Lobby szerverrel. Ha a Rating Channel csatornán játszottál, a játék eredménystatisztikái nem kerülnek elküldésre a szerverre. A játék befejezése után újra kell létesítened a kapcsolatot az H5 Lobby szerverrel.

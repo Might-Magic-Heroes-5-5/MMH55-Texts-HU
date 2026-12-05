@@ -1,1 +1,1 @@
-﻿A lény teljesen meggyógyíthat egy egységet a célzott baráti csapatból, és eltávolíthatja a negatív hatásokat, de a varázslatokat nem.
+﻿A lény teljesen meggyógyíthat egy egységet a célpontként kijelölt baráti csoportból, valamint eloszlathatja a negatív hatásokat és az 1. szintű varázslatokat.

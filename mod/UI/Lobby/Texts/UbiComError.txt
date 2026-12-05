@@ -1,0 +1,1 @@
+﻿Az H5 Lobby szerver hibaüzenetet adott vissza.

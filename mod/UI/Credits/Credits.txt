@@ -4,74 +4,78 @@
 <credits_h1>Might & Magic: Heroes 5.5
 <credits_body>
 <credits_body>
-<credits_h2>Lead Designer, Programming, Skill System, Artifacts, ARMG, Adventure Map, Campaigns
+<credits_h2>Vezető tervező, programozás, képességrendszer, tárgyak, ARMG, kalandtérkép, kampányok
 <credits_body>
 <credits_body>Magnomagus
 <credits_body>
-<credits_h2>Lead Reverse Engineering, Reference Manual, Programming, Social Media
+<credits_h2>Vezető szerep a visszafejtésben, Referenciakézikönyv, Programozás, Közösségi média
 <credits_body>
 <credits_body>dredknight
 <credits_body>
-<credits_h2>Skillwheel, Creaturepedia, Mixed Neutrals in Campaign, UI Improvements
+<credits_h2>Képességkerék, Lénypédia, vegyes semleges lények a kampányban, a felhasználói felület fejlesztése
 <credits_body>
 <credits_body>theGryphon
 <credits_body>
-<credits_h2>Additional Reverse Engineering
+<credits_h2>Kampány-kiegyensúlyozás
+<credits_body>
+<credits_body>Sinitar
+<credits_body>
+<credits_h2>További visszafejtés
 <credits_body>
 <credits_body>Marko aka 'The way back..'
 <credits_body>Deflaktor
 <credits_body>Magnomagus
 <credits_body>
-<credits_h2>AI Programming
+<credits_h2>AI Programozás
 <credits_body>
 <credits_body>Quantomas
 <credits_body>
-<credits_h2>Mapmixer Utility
+<credits_h2>Mapmixer segédprogram
 <credits_body>
 <credits_body>theGryphon, cichy
 <credits_body>
-<credits_h2>LUA Library
+<credits_h2>LUA Könyvtár
 <credits_body>
 <credits_body>RedHeavenHero
 <credits_body>
-<credits_h2>Additional Models and Textures
+<credits_h2>További modellek és textúrák
 <credits_body>
 <credits_body>Zobr
 <credits_body>Manulli
 <credits_body>Zahar
 <credits_body>Narron
 <credits_body>
-<credits_h2>NCF Compatibility
+<credits_h2>NCF Kompatibilitás
 <credits_body>
 <credits_body>dredknight
 <credits_body>Psatkha
 <credits_body>
-<credits_h2>UHM Compatibility
+<credits_h2>UHM Kompatibilitás
 <credits_body>
 <credits_body>Gryw
 <credits_body>
-<credits_h2>Inspirational Scripts
+<credits_h2>Inspiráló szövegek
 <credits_body>
 <credits_body>PvP
 <credits_body>Prome7eus
 <credits_body>
-<credits_h2>Additional Text
+<credits_h2>Kiegészítő szöveg
 <credits_body>
 <credits_body>Krisys
 <credits_body>
-<credits_h2>Additional Interface Textures
+<credits_h2>További felületi textúrák
 <credits_body>
 <credits_body>Cepheus
 <credits_body>
-<credits_h2>New Logo
+<credits_h2>Új Logó
 <credits_body>
 <credits_body>forestsnownikita
 <credits_body>
-<credits_h2>Duel Mode
+<credits_h2>Harc Mód
 <credits_body>
 <credits_body>Skeggy
 <credits_body>
-<credits_h2>Translations
+<credits_h2>Fordítások
 <credits_body>
 <credits_body>Deintegro
 <credits_body>KjeraD
@@ -88,12 +92,12 @@
 <credits_body>Evine
 <credits_body>Ak00129
 <credits_body>
-<credits_h2>Ladder Website
+<credits_h2>Ranglétra Oldal
 <credits_body>
 <credits_body>Bulya
 <credits_body>Frogo
 <credits_body>
-<credits_h2>Special Thanks
+<credits_h2>Külön Köszönet:
 <credits_body>
 <credits_body>Gendbend
 <credits_body>Kalich
@@ -616,7 +620,7 @@
 <credits_body>Constantin Schohterus
 <credits_body>
 <credits_body>
-<credits_h2>Compatibility tests
+<credits_h2>Kompatibilitás tests
 <credits_body>David Levesque
 <credits_body>Martial Antoine
 <credits_body>

@@ -1,1 +1,1 @@
-﻿Sakk mód 3x3 formátumban, ahol minden játékosnak három serege van, és harc közben válthat közöttük.
+﻿3x3-as formátumú sakkmód, amelyben mindkét játékosnak három serege van, és a harc során ezek között válthat.
